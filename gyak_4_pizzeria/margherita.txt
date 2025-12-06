@@ -1,0 +1,5 @@
+flour: 300
+water: 195
+salt: 9
+yeast: 4.5
+toppings: tomato, mozzarella, basil

@@ -1,0 +1,5 @@
+flour: 300
+water: 170
+salt: 10
+yeast: 4.5
+toppings: tomato, mozzarella, mushroom, ham

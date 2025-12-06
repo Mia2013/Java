@@ -1,0 +1,4 @@
+Java hazifeladat;Iskola;2;LOW;COMPLETE
+Kutyasetaltatas;Hobbi;1;LOW;COMPLETE
+Fogaszat idopont;Egeszseg;5;HIGH;OPEN
+Szulinapi ajandek;Csalad;10;NORMAL;OPEN
